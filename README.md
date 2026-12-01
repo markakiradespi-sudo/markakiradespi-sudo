@@ -1,15 +1,4 @@
-<!--
-  =====================================================================
-  GitHub profile README - Mark Akira Despi
-  ---------------------------------------------------------------------
-  One last edit after this file is in your repository:
-  - Upload your formal photo (no sunglasses) as "formal-photo.jpg"
-    to this repository, then un-comment the image tag below so your
-    photo shows at the top of your profile.
-  =====================================================================
--->
-
-<!-- <p align="center"><img src="formal-photo.jpg" alt="Mark Akira Despi" width="220" /></p> -->
+<p align="center"><img src="formal-photo.jpg" alt="Mark Akira Despi" width="220" /></p>
 
 # Hi, I'm Mark Akira Despi
 
